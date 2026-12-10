@@ -1,0 +1,18 @@
+ISO3_code,Pais_es,Pais_en,primer_anio_G2,n_anios_G1_despues,anios_reversion_G1,primer_anio_G2_permanente,diferencia_anios,coincide
+URY,Uruguay,Uruguay,2024,0,Ninguno,2024,0,TRUE
+CUB,Cuba,Cuba,2025,0,Ninguno,2025,0,TRUE
+ARG,Argentina,Argentina,2035,0,Ninguno,2035,0,TRUE
+COL,Colombia,Colombia,2042,0,Ninguno,2042,0,TRUE
+BRA,Brasil,Brazil,2043,0,Ninguno,2043,0,TRUE
+PER,Perú,Peru,2047,0,Ninguno,2047,0,TRUE
+PAN,Panamá,Panama,2048,0,Ninguno,2048,0,TRUE
+ECU,Ecuador,Ecuador,2049,0,Ninguno,2049,0,TRUE
+MEX,México,Mexico,2059,0,Ninguno,2059,0,TRUE
+SLV,El Salvador,El Salvador,2063,0,Ninguno,2063,0,TRUE
+NIC,Nicaragua,Nicaragua,2068,0,Ninguno,2068,0,TRUE
+DOM,República Dominicana,Dominican Republic,2072,0,Ninguno,2072,0,TRUE
+HND,Honduras,Honduras,2076,0,Ninguno,2076,0,TRUE
+PRY,Paraguay,Paraguay,2077,0,Ninguno,2077,0,TRUE
+VEN,Venezuela,Venezuela,2077,0,Ninguno,2077,0,TRUE
+GTM,Guatemala,Guatemala,2082,0,Ninguno,2082,0,TRUE
+BOL,Bolivia,Bolivia,2099,0,Ninguno,2099,0,TRUE

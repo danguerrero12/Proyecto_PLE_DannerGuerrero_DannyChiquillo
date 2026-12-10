@@ -1,0 +1,59 @@
+=== R BASE ===
+@Manual{,
+  title = {R: A Language and Environment for Statistical Computing},
+  author = {{R Core Team}},
+  organization = {R Foundation for Statistical Computing},
+  address = {Vienna, Austria},
+  year = {2026},
+  doi = {10.32614/R.manuals},
+  url = {https://www.R-project.org/},
+}
+
+=== FactoMineR ===
+@Article{,
+  title = {{FactoMineR}: A Package for Multivariate Analysis},
+  author = {S\'ebastien L\^e and Julie Josse and Fran\c{c}ois Husson},
+  journal = {Journal of Statistical Software},
+  year = {2008},
+  volume = {25},
+  number = {1},
+  pages = {1--18},
+  doi = {10.18637/jss.v025.i01},
+}
+
+=== cluster ===
+@Manual{,
+  title = {cluster: Cluster Analysis Basics and Extensions},
+  author = {Martin Maechler and Peter Rousseeuw and Anja Struyf and Mia Hubert and Kurt Hornik},
+  year = {2026},
+  url = {https://CRAN.R-project.org/package=cluster},
+  note = {R package version 2.1.8.2 --- For new features, see the 'NEWS' and the 'Changelog' file in the package source)},
+}
+
+=== factoextra ===
+@Manual{,
+  title = {factoextra: Extract and Visualize the Results of Multivariate Data Analyses},
+  author = {Alboukadel Kassambara and Fabian Mundt},
+  year = {2026},
+  note = {R package version 2.2.0. With contributions from Laszlo Erdey (Faculty of Economics and Business, University of Debrecen, Hungary)},
+  url = {https://CRAN.R-project.org/package=factoextra},
+}
+
+=== dtwclust ===
+@Manual{,
+  title = {dtwclust: Time Series Clustering Along with Optimizations for the Dynamic
+Time Warping Distance},
+  author = {Alexis Sarda-Espinosa},
+  year = {2024},
+  note = {R package version 6.0.0},
+  url = {https://CRAN.R-project.org/package=dtwclust},
+  doi = {10.32614/CRAN.package.dtwclust},
+}
+
+@Article{,
+  title = {Time-Series Clustering in R Using the dtwclust Package},
+  author = {Alexis Sardá-Espinosa},
+  year = {2019},
+  journal = {The R Journal},
+  doi = {10.32614/RJ-2019-023},
+}
